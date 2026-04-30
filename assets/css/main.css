@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --color-primary: #2c2c2c;
+  --color-accent: #c8956c;
+  --color-accent-light: #e8c9a8;
+  --color-muted: #6b7280;
+  --color-surface: #fafaf9;
+  --color-card: #ffffff;
+}
+
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.3s ease;
+}
+.page-enter-from,
+.page-leave-to {
+  opacity: 0;
+}
